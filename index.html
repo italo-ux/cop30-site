@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="COP30 - Conferência das Partes sobre Mudanças Climáticas"
+    />
+    <title>COP30 - Conferência sobre Mudanças Climáticas</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body lang="pt-BR">
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <img src="img/Logo.webp" alt="Logo COP30" />
+          <h1>COP30</h1>
+        </div>
+        <button
+          class="menu-toggle"
+          aria-label="Menu de navegação"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Navegação principal">
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#palestrantes">Palestrantes</a></li>
+        <li><a href="#cadastro">Cadastro</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Alternar tema claro/escuro">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <h2>COP30: Conferência sobre Mudanças Climáticas</h2>
+          <p>
+            Entenda a importância da COP30 para o futuro do nosso planeta e como
+            podemos contribuir para a ação climática global.
+          </p>
+          <a href="#cadastro" class="cta-button">Cadastre-se Agora</a>
+        </div>
+        <img
+          src="img/COP30-website banner 4.png"
+          alt="Imagem representando a COP30"
+        />
+      </section>
+
+      <!-- About Section -->
+      <section id="sobre" class="about">
+        <div class="container">
+          <h2>O que é a COP30?</h2>
+          <p>
+            A COP30 é a Conferência das Partes da Convenção-Quadro das Nações
+            Unidas sobre Mudanças Climáticas. É um evento crucial onde países se
+            reúnem para discutir e negociar ações para combater as mudanças
+            climáticas.
+          </p>
+          <div class="about-cards">
+            <article class="about-card">
+              <img
+                src="img/bg-floresta-blur.jpg"
+                alt="Ícone de sustentabilidade"
+              />
+              <h3>Sustentabilidade</h3>
+              <p>
+                Promover práticas sustentáveis em diversos setores da economia.
+              </p>
+            </article>
+            <article class="about-card">
+              <img src="img/images.jpg" alt="Ícone de inovação" />
+              <h3>Inovação</h3>
+              <p>Desenvolver tecnologias limpas e renováveis para o futuro.</p>
+            </article>
+            <article class="about-card">
+              <img src="img/cop30.jpeg" alt="Ícone de educação" />
+              <h3>Educação</h3>
+              <p>
+                Informar e conscientizar a população sobre questões climáticas.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Agenda Section -->
+      <section id="agenda" class="agenda">
+        <div class="container">
+          <h2>Agenda</h2>
+          <div class="cards-grid" id="agenda-grid">
+            <!-- Populated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Speakers Section -->
+      <section id="palestrantes" class="speakers">
+        <div class="container">
+          <h2>Palestrantes</h2>
+          <div class="cards-grid" id="speakers-grid">
+            <!-- Populated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration Section -->
+      <section id="cadastro" class="registration">
+        <div class="container">
+          <h2>Cadastre-se</h2>
+          <p>Preencha o formulário abaixo para se registrar na COP30</p>
+          <form id="registration-form" class="form" novalidate>
+            <div class="form-group">
+              <label for="name">Nome Completo *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                aria-required="true"
+              />
+              <span class="error-message" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                aria-required="true"
+              />
+              <span class="error-message" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="state">UF (Estado) *</label>
+              <select id="state" name="state" required aria-required="true">
+                <option value="">Selecione um estado</option>
+                <option value="AC">Acre</option>
+                <option value="AL">Alagoas</option>
+                <option value="AP">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espírito Santo</option>
+                <option value="GO">Goiás</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernambuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+              </select>
+              <span class="error-message" id="state-error"></span>
+            </div>
+
+            <fieldset class="form-group">
+              <legend>Áreas de Interesse *</legend>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="energy"
+                    name="interests"
+                    value="Energia Renovável"
+                  />
+                  <label for="energy">Energia Renovável</label>
+                </div>
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="conservation"
+                    name="interests"
+                    value="Conservação"
+                  />
+                  <label for="conservation">Conservação</label>
+                </div>
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="technology"
+                    name="interests"
+                    value="Tecnologia"
+                  />
+                  <label for="technology">Tecnologia</label>
+                </div>
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="policy"
+                    name="interests"
+                    value="Política"
+                  />
+                  <label for="policy">Política Climática</label>
+                </div>
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="agriculture"
+                    name="interests"
+                    value="Agricultura"
+                  />
+                  <label for="agriculture">Agricultura Sustentável</label>
+                </div>
+              </div>
+              <span class="error-message" id="interests-error"></span>
+            </fieldset>
+
+            <div class="form-group checkbox-item">
+              <input
+                type="checkbox"
+                id="lgpd"
+                name="lgpd"
+                required
+                aria-required="true"
+              />
+              <label for="lgpd"
+                >Aceito a LGPD e política de privacidade *</label
+              >
+              <span class="error-message" id="lgpd-error"></span>
+            </div>
+
+            <button type="submit" class="submit-button">Enviar Cadastro</button>
+          </form>
+          <div id="form-success" class="success-message" style="display: none">
+            ✓ Cadastro realizado com sucesso!
+          </div>
+        </div>
+      </section>
+
+      <!-- Resources Section -->
+      <section id="recursos" class="resources">
+        <div class="container">
+          <h2>Recursos Educacionais</h2>
+          <div class="resources-grid">
+            <article class="resource-card">
+              <h3>
+                IPCC - Painel Intergovernamental sobre Mudanças Climáticas
+              </h3>
+              <p>Relatórios científicos sobre mudanças climáticas globais.</p>
+              <a
+                href="https://www.ipcc.ch"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visitar Site →</a
+              >
+            </article>
+            <article class="resource-card">
+              <h3>UNFCCC - Convenção das Nações Unidas</h3>
+              <p>Informações oficiais sobre as conferências climáticas.</p>
+              <a
+                href="https://unfccc.int"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visitar Site →</a
+              >
+            </article>
+            <article class="resource-card">
+              <h3>NASA - Mudanças Climáticas</h3>
+              <p>
+                Dados científicos e visualizações sobre mudanças climáticas.
+              </p>
+              <a
+                href="https://climate.nasa.gov"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visitar Site →</a
+              >
+            </article>
+            <article class="resource-card">
+              <h3>WWF - Educação Ambiental</h3>
+              <p>Recursos educacionais sobre conservação e sustentabilidade.</p>
+              <a
+                href="https://www.wwf.org"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visitar Site →</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div
+      id="modal"
+      class="modal"
+      role="dialog"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <div id="modal-body">
+          <!-- Content populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Sobre COP30</h4>
+            <p>
+              Uma iniciativa educacional para conscientizar sobre a importância
+              da ação climática global.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Links Úteis</h4>
+            <ul>
+              <li>
+                <a
+                  href="https://unfccc.int"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >UNFCCC</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.ipcc.ch"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >IPCC</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://climate.nasa.gov"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >NASA Climate</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contato</h4>
+            <p>Email: info@cop30.edu.br</p>
+            <p>Telefone: (xx) 9xxxx-xxxx</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 COP30 - Todos os direitos reservados</p>
+          <p>Página educacional sobre mudanças climáticas</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

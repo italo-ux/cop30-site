@@ -1,0 +1,114 @@
+{
+  "agenda": [
+    {
+      "id": 1,
+      "title": "Abertura da COP30",
+      "date": "2025-11-01",
+      "time": "09:00",
+      "location": "Auditório Principal",
+      "description": "Cerimônia de abertura com discursos de líderes globais sobre o compromisso climático."
+    },
+    {
+      "id": 2,
+      "title": "Painel: Energias Renováveis",
+      "date": "2025-11-01",
+      "time": "10:30",
+      "location": "Sala A",
+      "description": "Discussão sobre inovações em energia solar, eólica e hidrelétrica como soluções climáticas."
+    },
+    {
+      "id": 3,
+      "title": "Workshop: Agricultura Sustentável",
+      "date": "2025-11-02",
+      "time": "09:00",
+      "location": "Sala B",
+      "description": "Capacitação sobre práticas agrícolas que reduzem emissões de carbono e promovem biodiversidade."
+    },
+    {
+      "id": 4,
+      "title": "Sessão Plenária: Finanças Climáticas",
+      "date": "2025-11-02",
+      "time": "14:00",
+      "location": "Auditório Principal",
+      "description": "Negociações sobre financiamento para ações climáticas em países em desenvolvimento."
+    },
+    {
+      "id": 5,
+      "title": "Painel: Tecnologia e Inovação",
+      "date": "2025-11-03",
+      "time": "09:30",
+      "location": "Sala C",
+      "description": "Apresentação de tecnologias limpas e inovação para redução de emissões."
+    },
+    {
+      "id": 6,
+      "title": "Encerramento e Acordos Finais",
+      "date": "2025-11-05",
+      "time": "16:00",
+      "location": "Auditório Principal",
+      "description": "Conclusão da conferência com assinatura de acordos e compromissos climáticos globais."
+    }
+  ],
+  "speakers": [
+    {
+      "id": 1,
+      "name": "Dra. Maria Silva",
+      "title": "Climatologista e Pesquisadora",
+      "affiliation": "Instituto de Pesquisa Climática",
+      "topic": "Mudanças Climáticas Globais",
+      "bio": "Especialista em modelagem climática com mais de 20 anos de experiência em pesquisa ambiental."
+    },
+    {
+      "id": 2,
+      "name": "Prof. João Santos",
+      "title": "Economista Ambiental",
+      "affiliation": "Universidade Federal",
+      "topic": "Economia Circular e Sustentabilidade",
+      "bio": "Pesquisador focado em políticas de desenvolvimento sustentável e economia verde."
+    },
+    {
+      "id": 3,
+      "name": "Eng. Ana Costa",
+      "title": "Especialista em Energias Renováveis",
+      "affiliation": "Empresa de Energia Solar",
+      "topic": "Transição Energética",
+      "bio": "Pioneira na implementação de soluções de energia renovável em larga escala."
+    },
+    {
+      "id": 4,
+      "name": "Dr. Carlos Oliveira",
+      "title": "Biólogo Conservacionista",
+      "affiliation": "ONG Ambiental Global",
+      "topic": "Conservação da Biodiversidade",
+      "bio": "Dedicado à proteção de ecossistemas críticos e espécies em risco de extinção."
+    },
+    {
+      "id": 5,
+      "name": "Dra. Patricia Souza",
+      "title": "Especialista em Políticas Climáticas",
+      "affiliation": "Ministério do Meio Ambiente",
+      "topic": "Regulamentação e Governança Climática",
+      "bio": "Formuladora de políticas públicas voltadas para ação climática e sustentabilidade."
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "Novo Recorde de Adoção de Energia Solar",
+      "date": "2025-10-15",
+      "content": "Países desenvolvem tecnologias de energia solar mais eficientes, reduzindo custos de instalação em 40%."
+    },
+    {
+      "id": 2,
+      "title": "Compromisso Global para Proteção Florestal",
+      "date": "2025-10-10",
+      "content": "150 países se comprometem a proteger 80% de suas florestas até 2030."
+    },
+    {
+      "id": 3,
+      "title": "Inovação em Captura de Carbono",
+      "date": "2025-10-01",
+      "content": "Novas tecnologias de captura de CO2 direto da atmosfera ganham investimento massivo de governos."
+    }
+  ]
+}
